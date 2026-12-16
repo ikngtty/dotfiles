@@ -331,7 +331,7 @@ TODO: Make it scripts.
 3.  If `bundle` command is not installed since using an old Ruby,
     `gem install bundler`
     If Ruby < 2.3.0., `gem install bundler -v 1.17.3`
-4.  Move to `~/Configurations/gem` (after deploying), and `bundle update --all`
+4.  Move to `~/Configurations/gem` (after deploying), `bundle update --bundler` and `bundle update --all`
     (then `gem cleanup`).
 
 NOTE: These gems are installed globally (per virtual environment).
